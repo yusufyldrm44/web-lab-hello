@@ -23,3 +23,4 @@ npm run dev
 ```
 ## Ekran Goruntusu
 ![alt text](image.png)
+<img width="669" height="329" alt="image" src="https://github.com/user-attachments/assets/1d1525cb-152f-4fba-81e5-73c1727845d6" />
