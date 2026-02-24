@@ -8,6 +8,8 @@ function App() {
       <p>Bolum: Yazilim Muhendisligi</p>
       <p>Fırat Universitesi</p>
       <p>Web Programlama dersi lab uygulaması</p>
+      <p>Bu uygulama ReactJS kullanılarak geliştirilmiştir.</p>
+      <p>ReactJS, kullanıcı arayüzleri oluşturmak için kullanılan popüler bir JavaScript kütüphanesidir.</p>
     </div>
   )
 }
