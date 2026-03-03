@@ -69,7 +69,7 @@ function App() {
             <article className="project-card">
               <img src="seemp-automation-ekran.jpg" alt="SEEMP Automation sisteminin arayüzü" />
               <h3>SEEMP Automation</h3>
-              <p>Endüstri mühendisliği süreçlerini optimize etmek amacıyla geliştirdiğim kapsamlı bir otomasyon sistemi.</p>
+              <p>Gemi endüstrisi sertifikasyon süreçlerini dijitalleştiren, SEEMP dokümanlarının otomatik oluşturulmasını ve yönetimini sağlayan bir otomasyon projesi.</p>
               <ul className="skill-tags">
                 <li>TypeScript</li>
                 <li>Next.js</li>
@@ -77,12 +77,13 @@ function App() {
             </article>
 
             <article className="project-card">
-              <img src="hava-durumu-ekran.jpg" alt="Hava durumu uygulaması arayüzü" />
-              <h3>Hava Durumu</h3>
-              <p>OpenWeather API ile anlık hava durumu bilgisi.</p>
+              <img src="crypto-dashboard-ekran.jpg" alt="Crypto Trade Dashboard arayüzü" />
+              <h3>Crypto Trade Dashboard</h3>
+              <p>Binance API entegrasyonu ile anlık kripto para takibi yapan, soğuk cüzdan bağlantısıyla güvenli alım-satım işlemleri gerçekleştiren bir trading paneli.</p>
               <ul className="skill-tags">
-                <li>JavaScript</li>
-                <li>API</li>
+                <li>React</li>
+                <li>Binance API</li>
+                <li>Web3</li>
               </ul>
             </article>
           </div>
