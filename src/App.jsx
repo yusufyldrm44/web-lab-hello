@@ -10,59 +10,82 @@ function App() {
       </a>
 
       <header>
-        <h1>Yusuf'un Kişisel Portföyü</h1>
+        <span className="site-title">Yusuf'un Kişisel Portföyü</span>
+        <nav aria-label="Ana navigasyon">
+          <ul>
+            <li><a href="#hakkimda">Hakkımda</a></li>
+            <li><a href="#projeler">Projeler</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+          </ul>
+        </nav>
       </header>
-
-      <nav aria-label="Ana navigasyon">
-        <ul>
-          <li><a href="#hakkimda">Hakkımda</a></li>
-          <li><a href="#projeler">Projeler</a></li>
-          <li><a href="#iletisim">İletişim</a></li>
-        </ul>
-      </nav>
 
       <main id="main-content">
 
         {/* UYGULAMA-5: 2. Hakkımda Bölümü */}
         <section id="hakkimda">
           <h2>Hakkımda</h2>
+          <div className="about-content">
+            <figure>
+              <img src="profil.jpg" alt="Yusuf'un vesikalık fotoğrafı" />
+              <figcaption>Yusuf</figcaption>
+            </figure>
 
-          <figure>
-            <img src="profil.jpg" alt="Yusuf'un vesikalık fotoğrafı" />
-            <figcaption>Yusuf</figcaption>
-          </figure>
+            <div>
+              <p>
+                Merhaba, ben Fırat Üniversitesi'nde Yazılım Mühendisliği 3. sınıf öğrencisiyim.
+                Backend geliştirme alanına ilgi duyuyor ve bu alanda kendimi geliştiriyorum.
+              </p>
 
-          <p>
-            Merhaba, ben Fırat Üniversitesi'nde Yazılım Mühendisliği 3. sınıf öğrencisiyim.
-            Backend geliştirme alanına ilgi duyuyor ve bu alanda kendimi geliştiriyorum.
-          </p>
-
-          {/* DİKKAT: PDF'te bu liste zorunlu tutulduğu için puan kırılmaması adına eklendi */}
-          <h3>Kullandığım Teknolojiler:</h3>
-          <ul>
-            <li>HTML5 (Semantik Yapı)</li>
-            <li>CSS3</li>
-            <li>JavaScript / React</li>
-          </ul>
+              {/* DİKKAT: PDF'te bu liste zorunlu tutulduğu için puan kırılmaması adına eklendi */}
+              <h3>Kullandığım Teknolojiler:</h3>
+              <ul className="skill-tags" role="list" aria-label="Beceri etiketleri">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Git</li>
+              </ul>
+            </div>
+          </div>
         </section>
 
         {/* UYGULAMA-5: 3. Projelerim Bölümü */}
         <section id="projeler">
           <h2>Projelerim</h2>
+          <div className="project-grid">
+            <article className="project-card">
+              <img src="firat-kampus-ekran.jpg" alt="Fırat Kampüs uygulamasının ana sayfa ekran görüntüsü" />
+              <h3>Fırat Kampüs Mobil Uygulaması</h3>
+              <p>Üniversite öğrencilerinin kampüs içerisinde sosyalleşebileceği ve profesyonel ağ kurabileceği mobil platform.</p>
+              <ul className="skill-tags">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>MongoDB</li>
+              </ul>
+            </article>
 
-          <article>
-            <h3>Fırat Kampüs Mobil Uygulaması</h3>
-            <p>Üniversite öğrencilerinin kampüs içerisinde sosyalleşebileceği ve profesyonel ağ kurabileceği mobil platform.</p>
-            <img src="firat-kampus-ekran.jpg" alt="Fırat Kampüs uygulamasının ana sayfa ekran görüntüsü" />
-          </article>
+            <article className="project-card">
+              <img src="seemp-automation-ekran.jpg" alt="SEEMP Automation sisteminin arayüzü" />
+              <h3>SEEMP Automation</h3>
+              <p>Endüstri mühendisliği süreçlerini optimize etmek amacıyla geliştirdiğim kapsamlı bir otomasyon sistemi.</p>
+              <ul className="skill-tags">
+                <li>TypeScript</li>
+                <li>Next.js</li>
+              </ul>
+            </article>
 
-          <article>
-            <h3>SEEMP Automation</h3>
-            <p>Endüstri mühendisliği süreçlerini optimize etmek amacıyla geliştirdiğim kapsamlı bir otomasyon sistemi.</p>
-            <img src="seemp-automation-ekran.jpg" alt="SEEMP Automation sisteminin arayüzü" />
-          </article>
-
-        
+            <article className="project-card">
+              <img src="hava-durumu-ekran.jpg" alt="Hava durumu uygulaması arayüzü" />
+              <h3>Hava Durumu</h3>
+              <p>OpenWeather API ile anlık hava durumu bilgisi.</p>
+              <ul className="skill-tags">
+                <li>JavaScript</li>
+                <li>API</li>
+              </ul>
+            </article>
+          </div>
         </section>
 
         {/* UYGULAMA-5: 4. İletişim Bölümü (Uygulama-4 İsterleri ile Birlikte) */}
