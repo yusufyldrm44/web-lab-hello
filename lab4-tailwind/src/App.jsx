@@ -105,6 +105,9 @@ export default function App() {
                         <Link to="/ui-kit" className="text-sm font-medium text-accent dark:text-accent-light hover:text-accent-dark transition-colors">
                             UI Kit
                         </Link>
+                        <Link to="/projects" className="text-sm font-medium text-accent dark:text-accent-light hover:text-accent-dark transition-colors">
+                            Projeler (LAB-5)
+                        </Link>
                     </div>
 
                     <button
